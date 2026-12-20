@@ -23,6 +23,13 @@ window.PROFILE = {
     linkedin: "https://www.linkedin.com/in/dody-sancoko/",
   },
 
+  // ---------- CV / Resume ----------
+  // Local paths (e.g. "assets/cv-ios.pdf") or URLs. Leave "" to hide a button.
+  cv: {
+    ios: "assets/cv-ios.pdf",
+    aiml: "assets/cv-aiml.pdf",
+  },
+
   // ---------- Contact details for .vcf export ----------
   contact: {
     firstName: "Dody", // optional — derived from `name` if empty
